@@ -1,0 +1,31 @@
+# AI Sales Calling Agent — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Web Framework ─────────────────────────────────────────────
+fastapi==0.111.0          # The backend web framework
+uvicorn[standard]==0.29.0 # ASGI server to run FastAPI
+
+# ── Frontend ──────────────────────────────────────────────────
+streamlit==1.35.0         # The dashboard UI framework
+
+# ── AI / LLM ──────────────────────────────────────────────────
+openai==1.30.1            # OpenAI Python client (GPT-4o-mini)
+
+# ── HTTP Client ───────────────────────────────────────────────
+requests==2.32.2          # For future WhatsApp / Calendar API calls
+httpx==0.27.0             # Async HTTP (used internally by some libs)
+
+# ── Data & Utilities ──────────────────────────────────────────
+python-dotenv==1.0.1      # Load .env file variables
+python-multipart==0.0.9   # Required for FastAPI file uploads (CSV import)
+pydantic==2.7.1           # Data validation (used by FastAPI models)
+
+# ── Data Visualization (used in Streamlit charts) ─────────────
+pandas==2.2.2             # DataFrame operations for CSV / analytics
+plotly==5.22.0            # Interactive charts in Streamlit
+
+# ── Standard Library (no install needed, listed for reference) ─
+# sqlite3  → built into Python, no install needed
+# csv      → built into Python
+# uuid     → built into Python
+# datetime → built into Python
